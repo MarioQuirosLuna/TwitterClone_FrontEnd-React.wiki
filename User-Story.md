@@ -1,6 +1,6 @@
-Welcome to the Twitter-Clone_Front-end wiki!
+# Welcome to the Twitter-Clone_Front-end wiki!
 
-Challenge: Create a Twitter clone app - Tweeter. Use any front-end libraries of your choice. Create your API. Don’t look at the existing solution. Fulfill user stories below:
+## Challenge: Create a Twitter clone app - Tweeter. Use any front-end libraries of your choice. Create your API. Don’t look at the existing solution. Fulfill user stories below:
 
     * User story: I can see my profile or others' profile
 
